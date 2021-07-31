@@ -1,16 +1,17 @@
+- Click form button event
 ```
 on click form button:
 ```
-- Click form button event
 
 **event-values**: event-player
 
 **event-data**: "form-id" "response" "button-id" "button-name"
 
+- Submit custom form
 ```
 on submit custom form:
 ```
-- Submit custom form
+
 
 **event-values**: event-player
 
