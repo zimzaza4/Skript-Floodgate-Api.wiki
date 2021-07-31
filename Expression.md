@@ -24,6 +24,6 @@
 ```
 [the] input [component] display[s] %string% with placeholder %string% and default [text] %string%
 ```
-- Return a input component
+- Return a input component(strings)
 
 
