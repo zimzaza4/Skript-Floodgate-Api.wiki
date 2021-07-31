@@ -17,7 +17,7 @@
 .
 
 ```
-[the] button display[s] %string%[ with (path icon %-string%|url icon %-string%]
+[the] button display[s] %string%[ with (path icon %-string%|url icon %-string%)]
 ```
 - Return a button(strings)
 
