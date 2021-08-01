@@ -9,7 +9,7 @@ command /BedrockShop:
 
 on form button click:
     if event-data "form-id" is "shop_form":
-        event-data "button-id" is 0:
+        event-data "button-id" is 0
         money of player >= 5:
             give apple to player
             remove 5 from money of player
