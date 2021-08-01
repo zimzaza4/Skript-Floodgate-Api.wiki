@@ -15,3 +15,14 @@ on form button click:
                 remove 5 from money of player
                 
 ```
+
+Join Form
+```
+on join:
+    if player is from floodgate:
+        wait 3 ticks
+        set {_F} to modal form with title "Welcome!" and buttons "Thanks" "OK"
+        add content "Welcome here!" to {_F}
+        send-form {_F} to player
+```
+        
