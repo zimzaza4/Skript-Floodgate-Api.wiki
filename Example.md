@@ -4,7 +4,7 @@ command /BedrockShop:
     trigger:
         if player is from floodgate: # Floodgate-Skript
             set {_Form} to simple form with title "Shop"
-            add button display "Apple - 5 gold" to {_Form}
+            add button display "Apple - 5 gold" to form {_Form}
             send-form {_Form} with id "shop_form" to player
 
 on click form button:
@@ -22,7 +22,7 @@ on join:
     if player is from floodgate:
         wait 3 ticks
         set {_F} to modal form with title "Welcome!" and buttons "Thanks" "OK"
-        add content "Welcome here!" to {_F}
+        add content "Welcome here!" to form {_F}
         send-form {_F} with id "Welcome_Form" to player
 ```
         
