@@ -23,6 +23,6 @@ on join:
         wait 3 ticks
         set {_F} to modal form with title "Welcome!" and buttons "Thanks" "OK"
         add content "Welcome here!" to {_F}
-        send-form {_F} to player
+        send-form {_F} with id "Welcome_Form" to player
 ```
         
