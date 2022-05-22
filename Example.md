@@ -15,7 +15,7 @@ on click form button:
                 give apple to player
                 remove 5 from money of player
         else if data "button-id" is 1:
-            if money of player >= 5:
+            if money of player >= 10:
                 give iron ingot to player
                 remove 10 from money of player
                 
