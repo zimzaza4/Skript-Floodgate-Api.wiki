@@ -1,3 +1,20 @@
+**Execute Command**
+```
+command /menu:
+    trigger:
+        if player is from floodgate:
+            set {_Form} to simple form with title "Commands"
+            add button display "Spawn" to form {_Form}
+            add button display "Shop" to form {_Form}
+            send-form {_Form} with id "command_form" to player
+
+on click form button:
+    if data "form-id" is "command_form":
+        if data "button-id" is 0:
+            make player execute command "spawn"
+        else if data "button-id" is 1:
+            make player execute command "shop"
+```
 **Shop Form**
 ```
 command /BedrockShop:
