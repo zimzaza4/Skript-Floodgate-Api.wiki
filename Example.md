@@ -19,7 +19,7 @@ on click form button:
 ```
 command /BedrockShop:
     trigger:
-        if player is from floodgate: # Floodgate-Skript
+        if player is from floodgate:
             set {_Form} to simple form with title "Shop"
             add button display "Apple - 5 gold" to form {_Form}
             add button display "Iron - 10 gold" to form {_Form}
@@ -46,5 +46,13 @@ on join:
         set {_F} to modal form with title "Welcome!" and buttons "Thanks" "OK"
         add content "Welcome here!" to form {_F}
         send-form {_F} with id "Welcome_Form" to player
+```
+
+Pocket UI Warn
+```
+on join:
+    if ui profile of player is "POCKET":
+        wait 1 second
+        send "&cPlease use classical ui!"
 ```
         
