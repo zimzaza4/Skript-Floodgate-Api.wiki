@@ -13,14 +13,13 @@
 ```
 [the] custom form with title %string%
 ```
-- Return a custom form
+- a custom form
 
 
 ```
 [the] button display[s] %string%[ with (path icon %-string%|url icon %-string%)]
 ```
 - Return a button(strings)
-
 ```
 [the] input [component] display[s] %string% with placeholder %string% and default [text] %string%
 ```
