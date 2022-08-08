@@ -1,3 +1,14 @@
+**new**
+```
+create section with {_proxy}, {_form}, {_data} stored in {_handler}:
+    set {_response} to parse response {_data} by {_form}
+    if response {_response} is closed:
+        send "good" to {_p}
+set response handler of {_builder} to section handler {_handler}
+send form {_builder} to {_p}
+```
+
+
 **Execute Command**
 ```
 command /menu:
