@@ -1,10 +1,10 @@
 ```
-send-form %object% to %player%
+send form %object% [with id %text%] to %player%
 ```
-- Send a form to the player
+- Send a form to the player 
 
 ```
 add %strings% to form %object%
 ```
-- Add a component or button to the Form
+- Add component to the Form
 
