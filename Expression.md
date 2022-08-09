@@ -29,7 +29,7 @@
 
 
 ```
-[the] slider component display[s] %string% with min[imum][ value] %number%, max[imum] [value] %number%, step %number%, default [value ]%number%
+[the] slider component display[s] %string% with min[imum] [value] %number%, max[imum] [value] %number%, step %number%, default [value] %number%
 ```
 - a slider component(strings)
 
